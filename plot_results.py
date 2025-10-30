@@ -135,5 +135,5 @@ def plot_problem4():
 if __name__ == "__main__":
     print("Generating plots...")
     plot_problem1()
-    plot_problem4()
+    # plot_problem4()
     print("All plots generated successfully!")
